@@ -132,7 +132,7 @@ function App() {
         <section id="about">
           <h2>About Me</h2>
           <img className="about-img" src="about.jpg" alt="Web development workspace" />
-          <p>I am a CSE graduate from Daffodil International University. I am learning front-end development and building projects with HTML, CSS, JavaScript and React.</p>
+          <p>I am a CSE graduate from Daffodil International University. I am learning front-end development and building projects with HTML, CSS, JavaScript and React.My goal is to gradually grow into a full-stack developer by learning backend development as well.</p>
         </section>
 
         <section id="skills">
