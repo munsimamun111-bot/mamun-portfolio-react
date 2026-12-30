@@ -46,7 +46,7 @@ const projects = [
     type: "big",
     image: "portfolio.jpg",
     description: "My personal portfolio website built with React, with dark mode, project search and filters.",
-    github: "https://github.com/munsimamun111-bot",
+     github: "https://github.com/munsimamun111-bot/mamun-portfolio-react",
     live: "#home",
   },
 ];
@@ -169,7 +169,6 @@ function App() {
                 <a href={project.github} target="_blank" rel="noreferrer">{project.name}</a>
                 <p>{project.description}</p>
                 <p>Technologies: HTML, CSS, JavaScript</p>
-                <a className="project-btn" href={project.live} target="_blank" rel="noreferrer">Live Demo</a>
                 <a className="project-btn" href={project.github} target="_blank" rel="noreferrer">GitHub Code</a>
               </li>
             ))}
